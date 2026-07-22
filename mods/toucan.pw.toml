@@ -1,0 +1,13 @@
+name = "toucanLib"
+filename = "toucanlib-fabric-1.21.1-0.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dXwOQg6L/versions/JqJeLNJd/toucanlib-fabric-1.21.1-0.3.1.jar"
+hash-format = "sha512"
+hash = "c2f716c8b537aef673bd6d3baa0a0eef7a9250b2b6d44c6364e062f7e0dd7a117f79faf290557e361cc807e5bb635dcef7c985ade658180d645d1195dadc4166"
+
+[update]
+[update.modrinth]
+mod-id = "dXwOQg6L"
+version = "JqJeLNJd"

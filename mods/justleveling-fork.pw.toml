@@ -1,0 +1,13 @@
+name = "JustLeveling Fork"
+filename = "justlevelingfork-fabric-1.2.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LqrwcaUD/versions/ZGHHvHV8/justlevelingfork-fabric-1.2.6.jar"
+hash-format = "sha512"
+hash = "9c6bb2b4d717a953b0fb561bd69cafb85c1cd554fb6de524620e4ec621f7a121cda08884e24d71264c2b77e44a3ff2c8f61c9ca41a0aaac5dd55f6f210675a50"
+
+[update]
+[update.modrinth]
+mod-id = "LqrwcaUD"
+version = "ZGHHvHV8"

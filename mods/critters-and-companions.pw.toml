@@ -1,0 +1,13 @@
+name = "Critters and Companions"
+filename = "crittersandcompanions-fabric-1.21.1-2.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/O9xgOoWZ/crittersandcompanions-fabric-1.21.1-2.6.1.jar"
+hash-format = "sha512"
+hash = "2ad3a23f742327cf71d7cc290ad76b09ac2328d40914d6599b753aa90c5d8c20f275f6204c90f0e7edc88112fed8110c73649d117d6d5e3554a1016b694fef94"
+
+[update]
+[update.modrinth]
+mod-id = "Yd4wb5wZ"
+version = "O9xgOoWZ"

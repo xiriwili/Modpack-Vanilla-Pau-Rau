@@ -1,0 +1,13 @@
+name = "Fragmentum"
+filename = "fragmentum-fabric-1.21.1-2.2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/49C5QgTK/versions/xRlfdkF7/fragmentum-fabric-1.21.1-2.2.4.jar"
+hash-format = "sha512"
+hash = "4371dabbe4a7b880c3527006e1fe256cd464e283c4f5c2653100b8843cfd544bf6fe09cd4b5aff854556e6324f2ae7f5fa49477dd1cb09086ae92080f3455597"
+
+[update]
+[update.modrinth]
+mod-id = "49C5QgTK"
+version = "xRlfdkF7"

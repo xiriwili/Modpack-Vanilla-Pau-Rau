@@ -1,0 +1,13 @@
+name = "All The Heads"
+filename = "AllTheHeads-v21.1.1-mc1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ax17wp3L/versions/DKO7tVIj/AllTheHeads-v21.1.1-mc1.21.1-Fabric.jar"
+hash-format = "sha512"
+hash = "3daf7fc8ba152301f062ebae321f49de5fa51570b5e81ad8656f6903c354fcd39e5fe2f5edf3138cb25222e58fa2af7435582b1ef8a40d0978ee1b6468440605"
+
+[update]
+[update.modrinth]
+mod-id = "Ax17wp3L"
+version = "DKO7tVIj"

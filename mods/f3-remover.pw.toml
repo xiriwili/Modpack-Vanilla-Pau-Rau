@@ -1,0 +1,13 @@
+name = "F3 Remover"
+filename = "f3remover-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kkwcTuZx/versions/AhsBQozQ/f3remover-1.0.1.jar"
+hash-format = "sha512"
+hash = "ff0c6981d0b4ee34a734ffb1e18496682fe7b3d7bc4b19db02c2dc7680f262087969ac873f8cc6e5f7f80c3f2114ef68e663ad2ad4d6a888d9472702f6aef2dc"
+
+[update]
+[update.modrinth]
+mod-id = "kkwcTuZx"
+version = "AhsBQozQ"

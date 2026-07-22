@@ -1,0 +1,13 @@
+name = "Modpack Vanilla+ Pau/Rau"
+author = "xiriwili"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c664d6c3b6dbbb7c44de45640895f8a8d8a592213c5f057174239938ca406294"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "1.21.1"

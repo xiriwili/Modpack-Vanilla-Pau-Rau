@@ -1,0 +1,13 @@
+name = "Loot Journal: Pickup Notifier"
+filename = "loot_journal-fabric-1.21.1-6.2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/OJ6ZYz5L/versions/eZiU4EaV/loot_journal-fabric-1.21.1-6.2.1.jar"
+hash-format = "sha512"
+hash = "356ddffc18693831e75fff410b58ba7fa1197babb2bb0e400992e76506b7c6d30e4ef1d4761b29a1a8b1f435e3c9a86d2f0d180ea087f18953c26d11a6d38c69"
+
+[update]
+[update.modrinth]
+mod-id = "OJ6ZYz5L"
+version = "eZiU4EaV"

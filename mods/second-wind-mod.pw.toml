@@ -1,0 +1,13 @@
+name = "Second Wind!"
+filename = "secondwind-fabric-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RQkWfoMK/versions/tT9SjV1y/secondwind-fabric-1.21.1-1.1.0.jar"
+hash-format = "sha512"
+hash = "d50d0581efce614a40d0ee48558216ff35ac2d96858cca154fcf392dae311bbe8cea91ab5a579c1bda96d01c348c24148aef9751249fa83682f3d0895de2ab46"
+
+[update]
+[update.modrinth]
+mod-id = "RQkWfoMK"
+version = "tT9SjV1y"
