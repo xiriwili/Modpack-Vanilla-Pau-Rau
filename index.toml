@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "1102440dd2533ba3a154419bb95ff1f81b858201eb0c44d2a2eea486c74e565a"
+hash = "0fb3808193da9b587367337d12d202d7b006e2522637a6502913d66a84f8626f"
 metafile = true
 
 [[files]]
@@ -52,7 +52,7 @@ metafile = true
 
 [[files]]
 file = "mods/critters-and-companions.pw.toml"
-hash = "5476cb0be248ae21583a47935b05aedaa95d86efb7bdd1b4eda299a9ea3d8c43"
+hash = "f886fb250389ebd99c30c9b19a35297bfc78c8bdd758416beca850a0bd8a5325"
 metafile = true
 
 [[files]]
@@ -212,7 +212,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "50a8e5e182923a1dfecd0550b33301a8f4473eea337a310b8b34a74f1691d959"
+hash = "1286ea201dfd94aa75b3565aa437f558da83e7f46d2b5d048e7b457cf9c085ec"
 metafile = true
 
 [[files]]
@@ -297,7 +297,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "cb058414c8eec4b174b40838f1eac04f56857ae02330254ce10c3a8e968aa8f4"
+hash = "da577331b73c4d9d62c696d9a14f192a20eeb6d7a47fb44fe4eda38e78576c81"
 metafile = true
 
 [[files]]
@@ -322,7 +322,7 @@ metafile = true
 
 [[files]]
 file = "mods/travelersbackpack.pw.toml"
-hash = "34af035d7ce19536de8d2bfff1d2692486af1c1fe0830c19fa397df9573f6ee3"
+hash = "70d9a7eb4678cf33d86e933ccbbce5d3e8f9b7b0dfc08211a90ea9516b407646"
 metafile = true
 
 [[files]]
